@@ -17,7 +17,7 @@ pip install -e .
 
 These commands are valid for Mac and Linux but will need modification for Windows.
 
-Once the environment has been built, use Visual Studio to load the _shell_growth_3d.ipynb_ notebook and locate the final cell:
+Once the environment has been built, use Visual Studio Code to load the _shell_growth_3d.ipynb_ notebook and locate the final cell:
 
 ```python
 NAME="ammonite"
