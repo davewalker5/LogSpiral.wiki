@@ -1,4 +1,4 @@
-<img src="https://github.com/davewalker5/LogSpiral/blob/main/log-spiral.png" alt="Logarithmic spiral with simulated shell apertures" width="100%">
+![Log Spiral Shell Growth](https://github.com/davewalker5/LogSpiral/blob/main/images/log-spiral.png)
 
 The foundation of the shell morphology model is the logarithmic spiral. This simple mathematical curve appears throughout nature and provides a useful approximation to the growth patterns seen in many mollusc shells.
 
