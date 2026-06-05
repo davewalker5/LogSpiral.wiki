@@ -1,10 +1,10 @@
 <table>
   <tr>
-    <td><img src="https://github.com/davewalker5/LogSpiral/blob/main/images/ammonite-001.png" width="100%"></td>
+    <td><img src="https://github.com/davewalker5/LogSpiral/blob/main/images/ammonite-002.png" width="100%"></td>
     <td><img src="https://github.com/davewalker5/LogSpiral/blob/main/images/ammonite-004.png" width="100%"></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/davewalker5/LogSpiral/blob/main/images/nautilus-001.png" width="100%"></td>
+    <td><img src="https://github.com/davewalker5/LogSpiral/blob/main/images/smooth-nautilus-002.png" width="100%"></td>
     <td><img src="https://github.com/davewalker5/LogSpiral/blob/main/images/turritella-001.png" width="100%"></td>
   </tr>
 </table>
