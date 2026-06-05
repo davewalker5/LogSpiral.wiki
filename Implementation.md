@@ -16,6 +16,21 @@ The shell is treated as a record of growth:
 
 Each aperture ring represents a moment in the shell’s developmental history.
 
+The shell mesh builder has this structure:
+
+```
+build_shell_mesh()
+    ├── build_aperture_rings()
+    │       ├── compute_ribbing_factor()
+    │       ├── compute_lip_factor()
+    │       ├── compute_inner_axes()
+    │       ├── pigmentation_band()
+    │       └── aperture_point()
+    │
+    ├── stitch_ring_surface()
+    └── stitch_wall_rim()
+```
+
 ## Chamber Septa Builder
 
 ```python
@@ -32,6 +47,16 @@ At intervals along the growth path:
 4. The resulting geometry forms a shallow concave chamber wall
 
 Older chambers can optionally be rendered darker than newer chambers to emphasise shell growth history.
+
+The septa builder has this structure:
+
+```
+build_chamber_septa()
+    ├── get_aperture_ring()
+    ├── estimate_growth_direction()
+    ├── build_single_septum()
+    └── stitch_septum_surface()
+```
 
 ## Siphuncle Builder
 
@@ -51,6 +76,16 @@ At each growth stage:
 4. Neighbouring tube sections are stitched into a continuous mesh
 
 This provides a simplified representation of the tube-like structure that connects chambered cephalopod shell compartments.
+
+The siphuncle builder has this structure:
+
+```
+build_siphuncle_mesh()
+    ├── choose_siphuncle_indices()
+    ├── siphuncle_centre_for_ring()
+    ├── build_siphuncle_ring()
+    └── stitch_tube_rings()
+```
 
 ## Rendering
 
