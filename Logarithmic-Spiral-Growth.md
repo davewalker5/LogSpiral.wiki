@@ -11,7 +11,7 @@ For shell modelling, the logarithmic spiral provides a natural way to represent 
 The model uses the polar equation:
 
 ```
-r = a e^(b x theta)
+r = a e^(b * theta)
 ```
 
 where:
@@ -26,8 +26,8 @@ Larger values of b produce more rapidly expanding spirals, while smaller values 
 The spiral is converted into Cartesian coordinates using:
 
 ```
-x = r x cos(theta)
-y = r x cos(theta)
+x = r * cos(theta)
+y = r * cos(theta)
 ```
 
 These coordinates define the path followed by the shell aperture during growth.
@@ -49,7 +49,7 @@ The model currently supports two approaches to aperture sizing.
 In proportional mode, aperture dimensions are calculated directly from spiral radius:
 
 ```
-width = k(w) x r
+width = k(w) * r
 height = k(h) r
 ```
 
@@ -64,7 +64,7 @@ Real shells often exhibit whorls that closely contact or partially overlap neigh
 The radius of the previous whorl is estimated as:
 
 ```
-r(inner) = r x e^(-2 x pi x b)
+r(inner) = r * e^(-2 * pi * b)
 ```
 
 which corresponds to one complete rotation earlier in the growth sequence.
@@ -78,7 +78,7 @@ dr = r - r(inner)
 Aperture width is derived from this spacing:
 
 ```
-width = s x dr
+width = s * dr
 ```
 
 where s is a user-controlled abutment factor.
@@ -86,7 +86,7 @@ where s is a user-controlled abutment factor.
 Aperture height is then calculated from the chosen width-to-height ratio:
 
 ```
-height = h x width
+height = h * width
 ```
 
 This approach produces apertures whose size is linked to the spacing between neighbouring whorls rather than to absolute shell size, allowing shells with closely contacting or overlapping whorls to be generated more naturally.
