@@ -1,12 +1,16 @@
-The models are implemented in the following Jupyter Notebooks in the _notebooks_ folder of the repository:
+## Entry-Point Notebooks
 
-| Notebook | Contents |
-| ---| ---|
-| maths.ipynb | Core mathematics for the log spiral and conical helix |
-| shell_growth_2d.ipynb | 2D test plots of the log spiral and conical helix |
-| shell_growth_3d.ipynb | 3D shell model builder |
+The entry-points for running the models are implemented in the following Jupyter Notebooks in the _notebooks_ folder of the repository:
 
-The core mathematics notebook is referenced by the others and is not intended to be run independently. To run the 3D shell builder, first create a virtual environment. From the root of the project:
+| Notebook                 | Contents                                                                                          |
+| ------------------------ | ------------------------------------------------------------------------------------------------- |
+| interactive_render.ipynb | Build a 3D shell and render in-notebook interactive views                                         |
+| static_render.ipynb      | Build a 3D shell and render static images of it to the _renders_ folder from differing viewpoints |
+| animated_render.ipynb    | Build a 3D shell and render a movie of its growth to the _renders_ folder                         |
+
+## Virtual Environment
+
+To run the 3D shell builder, first create a virtual environment. From the root of the project:
 
 ```bash
 python -m venv venv
@@ -17,15 +21,30 @@ pip install -e .
 
 These commands are valid for Mac and Linux but will need modification for Windows.
 
-Once the environment has been built, use Visual Studio Code to load the _shell_growth_3d.ipynb_ notebook and locate the final cell:
+## Running a Notebook
+
+Once the environment has been built, use Visual Studio to load the rendering notebook of interest and locate the final cell. The contents differ between the notebooks but all of them define the name of the preset to render, for example:
 
 ```python
 NAME="ammonite"
-main(NAME)
 ```
 
-_NAME_ should be set to the name of one of the preset shell configuration files in the data folder.
+Change this to the name of the preset shell configuration file of interest. The presets are held in the data folder.
 
 Once the preset name has been set, run the notebook. You may be prompted to select the Python virtual environment created, above.
 
-Once the notebook has completed, 3D chart windows for the non-transparent shell and, if configured in the preset file, the "cut-away" view with a transparent shell will be displayed under the final cell of the notebook.
+## Image Export
+
+The shell rendering pipeline uses Plotly for visualisation and Kaleido for image export. Kaleido renders figures using a local Chrome/Chromium engine before capturing the final image.
+
+Consequently, systems generating PNG renders must have Google Chrome (or a compatible Chromium browser) installed. During export, Chrome may briefly appear in the dock, task list, or process monitor. This behaviour is expected and forms part of the rendering process.
+
+This dependency affects only static image generation. Interactive notebook visualisations remain available without image export support.
+
+## Animated Shell Growth
+
+Animated shell growth works by first exporting each growth frame to an image file and then using ffmpeg to stitch the individual frames together to create a move.
+
+Consequently, it has the same requirements as _Image Export_, above, and additionally requires that ffmpeg is installed.
+
+Note that exporting an animation of shell growth can take some time.
