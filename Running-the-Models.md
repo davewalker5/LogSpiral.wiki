@@ -6,7 +6,7 @@ The entry-points for running the models are implemented in the following Jupyter
 | ------------------------ | ------------------------------------------------------------------------------------------------- |
 | interactive_render.ipynb | Build a 3D shell and render in-notebook interactive views                                         |
 | static_render.ipynb      | Build a 3D shell and render static images of it to the _renders_ folder from differing viewpoints |
-| animated_render.ipynb    | Build a 3D shell and render a movie of its growth to the _renders_ folder                         |
+| animated_render.ipynb    | Build a 3D shell and render a movie of its growth to the _movies_ folder                         |
 
 ## Virtual Environment
 
