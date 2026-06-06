@@ -39,7 +39,7 @@ The shell rendering pipeline uses Plotly for visualisation and Kaleido for image
 
 Consequently, systems generating PNG renders must have Google Chrome (or a compatible Chromium browser) installed. During export, Chrome may briefly appear in the dock, task list, or process monitor. This behaviour is expected and forms part of the rendering process.
 
-This dependency affects only static image generation. Interactive notebook visualisations remain available without image export support.
+This dependency affects only static image generation and animated shell growth generation (see below). Interactive notebook visualisations remain available without image export support.
 
 ## Animated Shell Growth
 
