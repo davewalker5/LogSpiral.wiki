@@ -1,11 +1,11 @@
 <table>
   <tr>
-    <td><img src="https://github.com/davewalker5/LogSpiral/blob/main/images/nautilus-001.png" width="100%"></td>
-    <td><img src="https://github.com/davewalker5/LogSpiral/blob/main/images/nautilus-002.png" width="100%"></td>
+    <td><img src="https://github.com/davewalker5/LogSpiral/blob/main/images/nautilus-opaque-presentation.png" width="100%"></td>
+    <td><img src="https://github.com/davewalker5/LogSpiral/blob/main/images/nautilus-opaque-top.png" width="100%"></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/davewalker5/LogSpiral/blob/main/images/nautilus-003.png" width="100%"></td>
-    <td><img src="https://github.com/davewalker5/LogSpiral/blob/main/images/nautilus-004.png" width="100%"></td>
+    <td><img src="https://github.com/davewalker5/LogSpiral/blob/main/images/nautilus-transparent-presentation.png" width="100%"></td>
+    <td><img src="https://github.com/davewalker5/LogSpiral/blob/main/images/nautilus-transparent-top.png" width="100%"></td>
   </tr>
 </table>
 
