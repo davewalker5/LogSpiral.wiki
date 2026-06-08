@@ -1,11 +1,12 @@
+
 <table>
   <tr>
-    <td><img src="https://github.com/davewalker5/LogSpiral/blob/main/images/ammonite-002.png" width="100%"></td>
-    <td><img src="https://github.com/davewalker5/LogSpiral/blob/main/images/ammonite-004.png" width="100%"></td>
+    <td><img src="https://github.com/davewalker5/LogSpiral/blob/main/images/ammonite-opaque-presentation.png" width="100%"></td>
+    <td><img src="https://github.com/davewalker5/LogSpiral/blob/main/images/ammonite-transparent-top.png" width="100%"></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/davewalker5/LogSpiral/blob/main/images/turritella-001.png" width="100%"></td>
-    <td><img src="https://github.com/davewalker5/LogSpiral/blob/main/images/smooth-nautilus-002.png" width="100%"></td>
+    <td><img src="https://github.com/davewalker5/LogSpiral/blob/main/images/turritella-opaque-presentation.png" width="100%"></td>
+    <td><img src="https://github.com/davewalker5/LogSpiral/blob/main/images/smooth-nautilus-opaque-presentation.png" width="100%"></td>
   </tr>
 </table>
 
@@ -22,3 +23,5 @@ Although highly simplified, the resulting models reproduce many features associa
 The emphasis is not on producing biologically exact simulations. Instead, the project explores how complex and recognisably natural forms can emerge from the interaction of relatively simple developmental rules.
 
 In this sense, the models can be viewed as small experiments in computational natural history. They sit somewhere between mathematical visualisation, procedural modelling and developmental morphology, using code as a tool for investigating the relationship between growth process and biological form.
+
+The chapters that follow describe the growth framework, mesh construction techniques and example shell morphologies developed during the project.
