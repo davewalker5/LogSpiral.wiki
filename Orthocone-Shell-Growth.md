@@ -13,6 +13,8 @@ Within the shell morphology model, the orthocone provides a useful contrast to s
 
 ## The Growth Axis
 
+![Orthocone Shell Growth](https://github.com/davewalker5/LogSpiral/blob/main/images/orthocone.png)
+
 The orthocone model is based on a simple linear growth path. The shell centreline is defined as:
 
 ```
