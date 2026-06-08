@@ -1,10 +1,7 @@
 <table>
   <tr>
-    <td><img src="https://github.com/davewalker5/LogSpiral/blob/main/images/ramshorn-001.png" width="100%"></td>
-    <td><img src="https://github.com/davewalker5/LogSpiral/blob/main/images/ramshorn-002.png" width="100%"></td>
-  </tr>
-  <tr>
-    <td><img src="https://github.com/davewalker5/LogSpiral/blob/main/images/ramshorn-003.png" width="100%"></td>
+    <td><img src="https://github.com/davewalker5/LogSpiral/blob/main/images/ramshorn-opaque-iso.png" width="100%"></td>
+    <td><img src="https://github.com/davewalker5/LogSpiral/blob/main/images/ramshorn-opaque-top.png" width="100%"></td>
   </tr>
 </table>
 
