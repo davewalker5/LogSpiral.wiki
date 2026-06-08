@@ -1,10 +1,7 @@
 <table>
   <tr>
-    <td><img src="https://github.com/davewalker5/LogSpiral/blob/main/images/flared-001.png" width="100%"></td>
-    <td><img src="https://github.com/davewalker5/LogSpiral/blob/main/images/flared-002.png" width="100%"></td>
-  </tr>
-  <tr>
-    <td><img src="https://github.com/davewalker5/LogSpiral/blob/main/images/flared-003.png" width="100%"></td>
+    <td><img src="https://github.com/davewalker5/LogSpiral/blob/main/images/flared-opaque-iso.png" width="100%"></td>
+    <td><img src="https://github.com/davewalker5/LogSpiral/blob/main/images/flared-opaque-top.png" width="100%"></td>
   </tr>
 </table>
 
