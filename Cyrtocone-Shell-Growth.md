@@ -4,8 +4,8 @@
     <td><img src="https://github.com/davewalker5/LogSpiral/blob/main/images/cyrtocone-transparent-iso.png" width="100%"></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/davewalker5/LogSpiral/blob/main/images/cyrtocone-opaque-presentatin.png" width="100%"></td>
     <td><img src="https://github.com/davewalker5/LogSpiral/blob/main/images/cyrtocone-transparent-top.png" width="100%"></td>
+    <td><img src="https://github.com/davewalker5/LogSpiral/blob/main/images/cyrtocone-opaque-presentation.png" width="100%"></td>
   </tr>
 </table>
 
