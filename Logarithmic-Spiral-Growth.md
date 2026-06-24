@@ -1,4 +1,4 @@
-![Log Spiral Shell Growth](https://github.com/davewalker5/LogSpiral/blob/main/images/log-spiral.png)
+<img alt="Log Spiral Shell Growth" src="https://github.com/davewalker5/LogSpiral/blob/main/images/log-spiral.png" width="600px">
 
 The logarithmic spiral formed the starting point of the shell morphology project and remains one of its most important growth models. Many molluscan shells can be approximated by logarithmic spiral growth, making it a useful framework for exploring shell form computationally.
 
@@ -42,7 +42,9 @@ A shell can be thought of as the accumulated record of a growing aperture. At ea
 
 The figure above shows a sequence of elliptical apertures positioned along the spiral growth path. As the spiral expands, the apertures increase in size, illustrating how shell growth proceeds through time.
 
-Although only a two-dimensional representation is shown here, the same principle forms the basis of the three-dimensional shell model. The shell surface emerges by sweeping successive apertures along the growth trajectory and connecting neighbouring growth stages together.
+<img alt="Ammonite Shell Growth" src="https://github.com/davewalker5/LogSpiral/blob/main/images/ammonite-growth-schematic.png" width="600px">
+
+The shell surface emerges by sweeping successive apertures along the growth trajectory and connecting neighbouring growth stages together.
 
 ## Aperture Sizing Modes
 
