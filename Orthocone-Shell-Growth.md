@@ -155,6 +155,8 @@ More broadly, the orthocone demonstrated that internal structures must be genera
 
 ## From Growth Axis to Shell
 
+<img alt="Orthocone Shell Growth" src="https://github.com/davewalker5/LogSpiral/blob/main/images/orthocone-growth-schematic.png" width="600px">
+
 The orthocone growth axis defines only the shell trajectory and aperture size.
 
 The visible shell itself is created in a separate stage by generating aperture rings along the growth path and connecting them together into a continuous mesh. Additional processes such as shell-wall thickness, growth ribs, pigmentation patterns and aperture modification are then applied to produce the final shell geometry.
