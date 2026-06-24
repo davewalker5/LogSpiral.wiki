@@ -17,7 +17,7 @@ Within the shell morphology framework, the cyrtocone provides an important demon
 
 ## A Curved Growth Path
 
-![Cyrtocone Shell Growth](https://github.com/davewalker5/LogSpiral/blob/main/images/cyrtocone-growth-schematic.png)
+<img alt="Cyrtocone Shell Growth" src="https://github.com/davewalker5/LogSpiral/blob/main/images/cyrtocone-growth-schematic.png" width="600px">
 
 The cyrtocone differs from the orthocone primarily in the geometry of its growth axis.
 
