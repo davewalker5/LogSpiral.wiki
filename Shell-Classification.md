@@ -155,7 +155,7 @@ Rather than forcing shells into rigid categories, the classification records the
 
 A classification exporter is provided that extracts the classification data from the presets and exports it in CSV format. To extract the classification from the presets in the _data_ folder and write the results to a CSV file, first activate the virtual environment for the project and then:
 
-```json
+```bash
 python scripts/export-preset-classification.py -o /path/to/csv-file.csv
 ```
 
