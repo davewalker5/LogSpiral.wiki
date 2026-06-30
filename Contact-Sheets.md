@@ -102,7 +102,7 @@ python scripts/make-contact-sheet.py --rows 4 --cols 6
 
 ### Grouping Options
 
-The _--group-by_ option accepts any of the classification fields (see the section on _Shell Classification_ for more details) to group the images on the contact sheet. Additionally, it will also accept the following that related to the rendered view of the shell:
+The _--group-by_ option accepts any of the classification fields (see the section on _Shell Classification_ for more details) to group the images on the contact sheet. Additionally, it will also accept the following that relate to the rendered view of the shell:
 
 | Value  | Filters by                                       |
 | ------ | ------------------------------------------------ |
@@ -118,7 +118,7 @@ python scripts/make-contact-sheet.py --group-by geometry
 
 ### Filtering Options
 
-The _--filter-by_ option accepts any of the classification fields (see the section on _Shell Classification_ for more details) to filter the images that are included on the contact sheet. Additionally, it will also accept the following that related to the rendered view of the shell:
+The _--filter-by_ option accepts any of the classification fields (see the section on _Shell Classification_ for more details) to filter the images that are included on the contact sheet. Additionally, it will also accept the following that relate to the rendered view of the shell:
 
 | Value  | Filters by                                       |
 | ------ | ------------------------------------------------ |
