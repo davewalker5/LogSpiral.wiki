@@ -102,30 +102,32 @@ python scripts/make-contact-sheet.py --rows 4 --cols 6
 
 ### Grouping Options
 
-The _--group-by_ option accepts the following values to group the images on the contact sheet:
+The _--group-by_ option accepts any of the classification fields (see the section on _Shell Classification_ for more details) to group the images on the contact sheet. Additionally, it will also accept the following that related to the rendered view of the shell:
 
-| Value    | Groups by                                                               |
-| -------- | ----------------------------------------------------------------------- |
-| shell    | The shell "type" (i.e. the name of the preset)                          |
-| geometry | The growth geometry, defined in the "geometry" property for each preset |
-| family   | The shell family, defined in the "family" property for each preset      |
-| view     | The viewpoint from which each image was captured                        |
-| render   | The render type (opaque or transparent)                                 |
+| Value  | Filters by                                       |
+| ------ | ------------------------------------------------ |
+| shell  | The shell "type" (i.e. the name of the preset)   |
+| view   | The viewpoint from which each image was captured |
+| render | The render type (opaque or transparent)          |
+
+ For example, to group by geometry:
+
+```bash
+python scripts/make-contact-sheet.py --group-by geometry
+```
 
 ### Filtering Options
 
-The _--filter-by_ option accepts the following properties for filtering the images on the contact sheet:
+The _--filter-by_ option accepts any of the classification fields (see the section on _Shell Classification_ for more details) to filter the images that are included on the contact sheet. Additionally, it will also accept the following that related to the rendered view of the shell:
 
-| Value    | Filters by                                                               |
-| -------- | ----------------------------------------------------------------------- |
-| shell    | The shell "type" (i.e. the name of the preset)                          |
-| geometry | The growth geometry, defined in the "geometry" property for each preset |
-| family   | The shell family, defined in the "family" property for each preset      |
-| view     | The viewpoint from which each image was captured                        |
-| render   | The render type (opaque or transparent)                                 |
+| Value  | Filters by                                       |
+| ------ | ------------------------------------------------ |
+| shell  | The shell "type" (i.e. the name of the preset)   |
+| view   | The viewpoint from which each image was captured |
+| render | The render type (opaque or transparent)          |
 
-Multiple filters may be specified in _property=value_ format so, for example, the following will include only opaque renders for the coiled cephalopod family viewed from an isometric perspective:
+Multiple filters may be specified in _property=value_ format so, for example, the following will include only opaque renders for the ammonoid family viewed from an isometric perspective:
 
 ```bash
-python scripts/make-contact-sheet.py --filter-by render=opaque --filter-by view=isometric --filter-by family=coiled-cephalopod
+python scripts/make-contact-sheet.py --filter-by render=opaque --filter-by view=isometric --filter-by family=ammonoid
 ```
