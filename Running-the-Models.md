@@ -2,11 +2,13 @@
 
 The entry-points for running the models are implemented in the following Jupyter Notebooks in the _notebooks_ folder of the repository:
 
-| Notebook                 | Contents                                                                                          |
-| ------------------------ | ------------------------------------------------------------------------------------------------- |
-| interactive_render.ipynb | Build a 3D shell and render in-notebook interactive views                                         |
-| static_render.ipynb      | Build a 3D shell and render static images of it to the _renders_ folder from differing viewpoints |
-| animated_render.ipynb    | Build a 3D shell and render a movie of its growth to the _movies_ folder                         |
+| Notebook                    | Contents                                                                                                |
+| --------------------------- | ------------------------------------------------------------------------------------------------------- |
+| animated_render.ipynb       | Build a 3D shell and render a movie of its growth to the _movies_ folder                                |
+| generate_shell_meshes.ipynb | Pre-generate shell, chamber septa and siphuncle meshes for all presets for the morphospace explorer     |
+| interactive_render.ipynb    | Build a 3D shell and render in-notebook interactive views                                               |
+| schematic_render.ipynb      | Build a 3D wireframe render of shell growth illustrating sweeping of the aperture along the growth path |
+| static_render.ipynb         | Build a 3D shell and render static images of it to the _renders_ folder from differing viewpoints       |
 
 ## Virtual Environment
 
