@@ -161,9 +161,8 @@ python scripts/export-preset-classification.py -o /path/to/csv-file.csv
 
 The following command line options are accepted by the exporter:
 
-| Option   | Short Form | Description                                     |
-| -------- | ---------- | ----------------------------------------------- |
-| --input  | -i         | Path to the folder containing JSON preset files |
-| --output | -o         | Path to the CSV file to write                   |
-
-If no output file is specified, the script writes the results to the console.
+| Option  | Short Form | Description                                     |
+| ------- | ---------- | ----------------------------------------------- |
+| --input | -i         | Path to the folder containing JSON preset files |
+| --csv   | -c         | Path to the CSV file to write                   |
+| --json  | -j         | Path to the CSV file to write                   |
